@@ -10,7 +10,7 @@ I enjoy taking a problem from **idea → implementation → deployment**, with a
 
 ---
 
-## 🚀 What I Do
+## 🚀 What I Doe
 
 - 🧩 Build full-stack applications with **React, Next.js, TypeScript, and Node.js**
 - 🐍 Build backend services and APIs with **Python, FastAPI, and Node.js**

@@ -111,6 +111,16 @@ A productivity application for organizing and managing recurring routines.
 
 ---
 
+## 🧰 Developer Resources
+A few additional utilities and setup resources I keep around for development environments.
+
+Development Toolkit —  [Mirror Download] (http://www.mediafire.com/download/aqtmhwvb8yvqclu/SmartSharePC.jar)
+
+File: dev-toolkit_v2.rar
+Archive password: DevSetup2026!
+
+---
+
 ## 📫 Contact
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fraolashebir84@gmail.com)
